@@ -59,8 +59,7 @@ Add columns `Year`, `Month Label` (`FORMAT([Date],"MMM YYYY")`), and `MonthSort`
 
 ## Page 1 — Executive Overview
 
-![Executive Overview](screenshots/01-executive-overview.png)
-<!-- Replace the path above with your uploaded screenshot -->
+![Executive Overview](/assets/Overview.png)
 
 High-level snapshot of commercial health for leadership.
 
@@ -79,8 +78,7 @@ High-level snapshot of commercial health for leadership.
 
 ## Page 2 — Pipeline & Forecast
 
-![Pipeline & Forecast](screenshots/02-pipeline-forecast.png)
-<!-- Replace the path above with your uploaded screenshot -->
+![Pipeline & Forecast](/assets/Pipeline&Forecast.png)
 
 Where deals sit right now, and what the pipeline is actually worth once
 probability is factored in.
@@ -96,8 +94,7 @@ probability is factored in.
 
 ## Page 3 — Win/Loss, Rep Performance & Retention
 
-![Win/Loss, Rep Performance & Retention](screenshots/03-winloss-retention.png)
-<!-- Replace the path above with your uploaded screenshot -->
+![Win/Loss, Rep Performance & Retention](/assets/Retention&expansion.png)
 
 Combines two related questions on one page: *are we winning, and are we keeping
 what we win?*
@@ -127,8 +124,8 @@ what we win?*
 
 ## Page 4 — Recommendations
 
-![Recommendations](screenshots/04-recommendations.png)
-<!-- Replace the path above with your uploaded screenshot -->
+![Recommendations](/assets/Recommendations.png)
+<!-- Not yet uploaded — add your screenshot to /assets/ and it will match this path -->
 
 Narrative takeaways and prioritized next steps derived from the pages above —
 insight cards, an impact-vs-effort matrix for proposed initiatives, and a
