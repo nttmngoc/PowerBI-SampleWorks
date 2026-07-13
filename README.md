@@ -1,7 +1,7 @@
 # CRM & Commercial Analytics Dashboard
 
 An interactive Power BI dashboard analyzing B2B SaaS sales pipeline, win/loss
-performance, sales rep productivity, and subscription retention — built on a
+performance, sales rep productivity, and subscription retention   built on a
 synthetic CRM dataset modeled after real-world sales operations.
 
 ## Why this dashboard
@@ -16,7 +16,7 @@ four report pages.
 
 **File:** [`crm_commercial_dataset.xlsx`](./crm_commercial_dataset.xlsx)
 
-Synthetic data (generated with Python/Faker, fully safe to publish — no real
+Synthetic data (generated with Python/Faker, fully safe to publish   no real
 company or customer data) modeling a B2B software vendor selling 5 product lines
 across 7 regions. Six related tables:
 
@@ -43,7 +43,7 @@ across 7 regions. Six related tables:
 DateTable = CALENDAR(DATE(2024,1,1), DATE(2026,6,30))
 ```
 Add columns `Year`, `Month Label` (`FORMAT([Date],"MMM YYYY")`), and `MonthSort`
-(`YEAR([Date])*100+MONTH([Date])`) — sort `Month Label` by `MonthSort`.
+(`YEAR([Date])*100+MONTH([Date])`)   sort `Month Label` by `MonthSort`.
 
 **Key relationships:**
 - `dim_accounts[account_id]` → `fact_opportunities[account_id]`
@@ -52,12 +52,12 @@ Add columns `Year`, `Month Label` (`FORMAT([Date],"MMM YYYY")`), and `MonthSort`
 - `fact_opportunities[opp_id]` → `fact_contracts[opp_id]`
 - `dim_accounts[account_id]` → `fact_contracts[account_id]`
 - `DateTable[Date]` → `fact_opportunities[created_date]` (active)
-- `DateTable[Date]` → `fact_opportunities[actual_close_date]` (inactive — activated
+- `DateTable[Date]` → `fact_opportunities[actual_close_date]` (inactive   activated
   via `USERELATIONSHIP` in close-date measures)
 
 ---
 
-## Page 1 — Executive Overview
+## Page 1   Executive Overview
 
 ![Executive Overview](/assets/Overview.png)
 
@@ -76,7 +76,7 @@ High-level snapshot of commercial health for leadership.
 
 ---
 
-## Page 2 — Pipeline & Forecast
+## Page 2   Pipeline & Forecast
 
 ![Pipeline & Forecast](/assets/Pipeline&Forecast.png)
 
@@ -85,14 +85,14 @@ probability is factored in.
 
 | Element | Meaning |
 |---|---|
-| **Funnel (count/value by stage)** | Snapshot of open deals by stage — not a cohort funnel, so counts don't strictly decrease stage over stage |
-| **Stacked bar — pipeline by team** | Which sales team (Enterprise / Mid-Market / SMB / Partner) holds how much open pipeline, broken down by stage |
-| **Opportunities closing this quarter** | Open deals with an expected close date inside the current quarter — the "what needs attention now" list |
+| **Funnel (count/value by stage)** | Snapshot of open deals by stage   not a cohort funnel, so counts don't strictly decrease stage over stage |
+| **Stacked bar   pipeline by team** | Which sales team (Enterprise / Mid-Market / SMB / Partner) holds how much open pipeline, broken down by stage |
+| **Opportunities closing this quarter** | Open deals with an expected close date inside the current quarter   the "what needs attention now" list |
 | **Weighted Forecast** | Open pipeline value adjusted by a probability-per-stage assumption (10%/25%/50%/75%), giving a more realistic revenue expectation than raw pipeline value |
 
 ---
 
-## Page 3 — Win/Loss, Rep Performance & Retention
+## Page 3   Win/Loss, Rep Performance & Retention
 
 ![Win/Loss, Rep Performance & Retention](/assets/Retention&expansion.png)
 
@@ -103,10 +103,10 @@ what we win?*
 
 | Element | Meaning |
 |---|---|
-| **Win Rate Trend** | Monthly win rate — how consistently the team converts closed deals |
+| **Win Rate Trend** | Monthly win rate   how consistently the team converts closed deals |
 | **Win Rate by Lead Source** | Which acquisition channel (referral, inbound, outbound...) converts best |
 | **Rep Leaderboard** | Each rep's quota, closed revenue, quota attainment %, and win rate |
-| **Loss Reasons** (pie) | Why lost deals were lost — no single dominant cause in this dataset |
+| **Loss Reasons** (pie) | Why lost deals were lost   no single dominant cause in this dataset |
 
 **Retention & Expansion**
 
@@ -117,17 +117,17 @@ what we win?*
 | **Churn Rate** | Share of ended contracts that were lost entirely |
 | **At-Risk ARR** | ARR sitting in contracts flagged "At Risk" of non-renewal |
 | **Contracts by Status** | Count of contracts in each lifecycle state |
-| **ARR Trend** | Active ARR as of each month-end — a point-in-time balance, not a monthly sum |
+| **ARR Trend** | Active ARR as of each month-end   a point-in-time balance, not a monthly sum |
 | **Renewal Risk table** | Contracts expiring in the next 90 days, sorted by urgency, for proactive account management |
 
 ---
 
-## Page 4 — Recommendations
+## Page 4   Recommendations
 
 ![Recommendations](/assets/Recommendations.png)
-<!-- Not yet uploaded — add your screenshot to /assets/ and it will match this path -->
+<!-- Not yet uploaded   add your screenshot to /assets/ and it will match this path -->
 
-Narrative takeaways and prioritized next steps derived from the pages above —
+Narrative takeaways and prioritized next steps derived from the pages above  
 insight cards, an impact-vs-effort matrix for proposed initiatives, and a
 priority action list.
 
@@ -166,8 +166,8 @@ RETURN DIVIDE(Won, Closed)
 
 ## Tools used
 
-- **Power BI Desktop** — data modeling, DAX, report design
-- **Python (pandas, Faker)** — synthetic dataset generation
+- **Power BI Desktop**   data modeling, DAX, report design
+- **Python (pandas, Faker)**   synthetic dataset generation
 
 ## Disclaimer
 
